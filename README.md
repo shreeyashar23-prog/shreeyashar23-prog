@@ -1,15 +1,13 @@
-# hi, i'm shreeya 👋
-
-**uwaterloo math + laurier bba.**  
-building at the intersection of data, finance, and tech.  
-📍 waterloo, on
+**uwaterloo math + laurier bba double degree.** i like building at the intersection of data, finance, and tech.  
 
 ---
 
 ### 👁️ co-founder & cfo @ ReAlign
-> **🏆 winner — student impact challenge @ sxsw edu**
+> **🏆 grand winner @ sxsw edu · 1st @ youth science canada · gold @ milset global**
 
-turning early-stage math into real-world impact. we’re catching and treating lazy eye in kids — i ran the financial strategy, modeling, and business execution to help take it from an idea to a winning venture.
+first AI diagnostics + gamified therapy platform for pediatric lazy eye.  
+**70% faster** screening · **80.6% → 93.3%** accuracy in beta trials.  
+*as seen in Yahoo Finance, CBC News, MarketWatch & more.*
 
 ---
 
