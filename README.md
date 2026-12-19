@@ -1,15 +1,18 @@
 # hi, i'm shreeya 👋
 
-I'm a Math/BBA double degree student at the University of Waterloo and Wilfrid Laurier University. I like building things where data, finance and tech overlap.
+uwaterloo math + laurier bba double degree. i like building things where data, finance and tech overlap.
 
-### what i've been up to
-- 🏦 Built [**Ledgerline**](https://github.com/shreeyashar23-prog/ledgerline), a payments backend with double-entry bookkeeping and fraud detection (Python, FastAPI, SQLite)
-- 👁️ Co-founder & CFO of **ReAlign**, a web platform that helps diagnose and treat amblyopia in kids (Student Impact Challenge winner, SXSW EDU)
-- 💸 VP of Finance at **Junior Achievement South Western Ontario**, where I lead tech initiatives and helped grow company profitability by 20%
-- 🤖 Taught robotics and programming at Engineering Science Quest
+📍 waterloo, on
 
-### tools i use
-Python · SQL · Excel/VBA · Power BI · Java · C++ · Racket
+**right now:**
+- 👁️ co-founder & cfo @ **ReAlign**: helping catch and treat lazy eye in kids (won the student impact challenge @ sxsw edu)
 
-### say hi
-[LinkedIn](https://www.linkedin.com/in/shreeya-sharma23/)
+**previously:**
+- 📊 finance intern @ **Panorama India**: excel, financial reports and a lot of data cleaning
+- 🤖 instructor @ **Engineering Science Quest**: taught robotics + coding to 13-14 year olds
+
+**tech stack:**
+
+![Python](https://img.shields.io/badge/Python-1f1f1f?style=for-the-badge&logo=python) ![SQL](https://img.shields.io/badge/SQL-1f1f1f?style=for-the-badge&logo=sqlite) ![Excel](https://img.shields.io/badge/Excel%20%2F%20VBA-1f1f1f?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-1f1f1f?style=for-the-badge) ![Java](https://img.shields.io/badge/Java-1f1f1f?style=for-the-badge&logo=openjdk) ![C++](https://img.shields.io/badge/C%2B%2B-1f1f1f?style=for-the-badge&logo=cplusplus) ![Racket](https://img.shields.io/badge/Racket-1f1f1f?style=for-the-badge&logo=racket)
+
+**find me:** 💌 linkedin: [shreeya-sharma23](https://www.linkedin.com/in/shreeya-sharma23/)
