@@ -10,3 +10,6 @@ I'm a Math/BBA double degree student at the University of Waterloo and Wilfrid L
 
 ### tools i use
 Python · SQL · Excel/VBA · Power BI · Java · C++ · Racket
+
+### say hi
+[LinkedIn](https://www.linkedin.com/in/shreeya-sharma23/)
