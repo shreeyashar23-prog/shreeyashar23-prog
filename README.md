@@ -1,4 +1,4 @@
-# hey, I'm shreeya 👋
+# hey, i'm shreeya 👋
 
 **uwaterloo math + laurier bba double degree.** i like building at the intersection of data, finance, and tech.  
 
