@@ -11,8 +11,8 @@ first AI diagnostics + gamified therapy platform for pediatric lazy eye.
 *as seen in Yahoo Finance, CBC News, MarketWatch & more.*
 
 ### 🛠️ things i've built
-- 💸 **[RupeeCheck](https://github.com/shreeyashar23-prog/rupee-check)**: shows what banks and apps really keep when you send money from canada to india. fresh rates and quotes every morning. **[try it](https://shreeyashar23-prog.github.io/rupee-check/)**
-- 🍁 **[RoomCheck](https://github.com/shreeyashar23-prog/roomcheck)**: works out your TFSA, RRSP and FHSA room, and warns you before you over-contribute. runs in your browser. **[try it](https://shreeyashar23-prog.github.io/roomcheck/)**
+- 💸 **[Landed](https://github.com/shreeyashar23-prog/rupee-check)**: shows what banks and apps really keep when you send money from canada to india. fresh rates and quotes every morning. **[try it](https://shreeyashar23-prog.github.io/rupee-check/)**
+- 🍁 **[Headroom](https://github.com/shreeyashar23-prog/roomcheck)**: works out your TFSA, RRSP and FHSA room, and warns you before you over-contribute. runs in your browser. **[try it](https://shreeyashar23-prog.github.io/roomcheck/)**
 - 👻 **[Ghost Job Detector](https://github.com/shreeyashar23-prog/ghost-job-detector)**: tracks 62 companies' job boards every day to find postings that never seem to get filled. **[dashboard](https://shreeyashar23-prog.github.io/ghost-job-detector/)**
 - 🔮 **[Future You](https://github.com/shreeyashar23-prog/future-you)**: chat with yourself at 40 about money. the ai explains, tested python does the math.
 
